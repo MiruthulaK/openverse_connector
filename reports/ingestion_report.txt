@@ -1,0 +1,13 @@
+Ingestion Report
+----------------
+
+Attempted: 1390
+Ingested: 1100
+
+Rejected:
+LICENSE_FAIL: 0
+QC_FAIL: 282
+SAFETY_BLOCK: 0
+DOWNLOAD_FAIL: 0
+VERIFY_REQUIRED: 17
+DUPLICATE: 8
